@@ -1,0 +1,13 @@
+name: dance-analysis
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - ipykernel
+  - openpyxl
+  - matplotlib
+  - scikit-learn
+  - numpy
+  - seaborn
+  - pandas
+
