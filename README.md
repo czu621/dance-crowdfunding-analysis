@@ -20,6 +20,16 @@ This project explores what factors are associated with the fundraising success o
 - Jupyter Notebook
 - Git and GitHub
 
+## Data Source
+
+This project uses the Kickstarter Data, Global, 2009–2023 public-use dataset (ICPSR 38050, Version 3), distributed by the Inter-university Consortium for Political and Social Research.
+
+The dataset contains 610,015 Kickstarter campaigns and provides information on project categories, funding goals, pledged amounts, campaign dates, geographical locations, and fundraising outcomes.
+
+Source: https://doi.org/10.3886/ICPSR38050.v3
+
+Raw data files are stored locally and excluded from version control.
+
 ## Project Status
 
 Currently in development.
