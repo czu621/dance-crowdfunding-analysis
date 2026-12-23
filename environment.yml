@@ -10,4 +10,5 @@ dependencies:
   - numpy
   - seaborn
   - pandas
+  - pyarrow
 
